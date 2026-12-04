@@ -14,7 +14,7 @@
 
 <img src="img-src/icon.png" width = "100" height = "100" alt="LOGO"/>
 
-[English](README.md) | 简体中文
+[English](README.md) | **简体中文** | [日本語](README-ja-JP.md)
 
 修复被 HyperOS/MIUI 开发组丢弃的原生通知图标。
 
