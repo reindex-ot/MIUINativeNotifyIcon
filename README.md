@@ -14,7 +14,7 @@
 
 <img src="img-src/icon.png" width = "100" height = "100" alt="LOGO"/>
 
-English | [简体中文](README-zh-CN.md)
+**English** | [简体中文](README-zh-CN.md) | [日本語](README-ja-JP.md)
 
 Fix the stock notification bar icon function abandoned by the HyperOS/MIUI development team.
 
