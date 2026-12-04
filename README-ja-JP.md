@@ -14,7 +14,7 @@
 
 <img src="img-src/icon.png" width = "100" height = "100" alt="LOGO"/>
 
-[English](README.md) | [简体中文](README-zh-CN.md)
+[English](README.md) | [简体中文](README-zh-CN.md) | **日本語**
 
 HyperOS/MIUI の開発チームによって放棄された標準の通知バーアイコン機能を修正します。
 
@@ -57,7 +57,7 @@ HyperOS/MIUI の開発チームによって放棄された標準の通知バー�
 
 ### シナリオに応じたモジュールのバージョン
 
-インストールパッケージは 2 つの系統が存在します: **modern** と **legacy** の二種類です。
+インストールパッケージは 2 つの系統が存在します: **modern** と **legacy** の 2 種類です。
 
 - **modern** は、LSPosed などの libxposed API に対応する Xposed フレームワーク向け
 - **legacy** は、旧バージョンの LSPosed (1.9.0 以下) や EdXposed などの Xposed フレームワーク API に対応する Xposed フレームワーク向け
